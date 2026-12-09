@@ -1,3 +1,13 @@
+貨幣
+nano banana 3
+郭富城
+停課
+香港
+windy
+weather 香港
+警队
+藝人
+黎彼得
 餐券
 馬庫斯·拉什福德
 渣打
@@ -56,7 +66,6 @@ spotify wrapped
 東張西望食環署
 李家鼎
 黎應揚
-郭富城
 折扣
 12月
 余思敏
@@ -189,12 +198,3 @@ hong kong
 nations league
 spain vs england
 西班牙對英格蘭
-ronaldinho
-黃淑蔓
-姜大衛
-羅蘭
-冷鋒
-wta finals
-portugal vs denmark
-tvb
-lol
