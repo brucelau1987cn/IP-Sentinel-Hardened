@@ -8,18 +8,18 @@
   },
   "trust_module": {
     "white_urls": [
-      "https://www.daum.net/",
-      "https://www.yonhapnewstv.co.kr/news/MYH20261209111020KyP",
-      "https://www.yonhapnewstv.co.kr/news/AKR202612090759048CS",
-      "https://www.naver.com/",
-      "https://www.yonhapnewstv.co.kr/news/MYH20261209101055Y9I",
-      "https://www.kakao.com/",
-      "https://www.korea.kr/",
-      "https://www.yonhapnewstv.co.kr/news/AKR20261209112145bI3",
-      "https://www.kbstar.com/",
+      "https://www.yonhapnewstv.co.kr/news/AKR20261210153952zsh",
+      "https://www.yonhapnewstv.co.kr/news/MYH202612101509559vm",
       "https://www.coupang.com/",
+      "https://www.kbstar.com/",
+      "https://www.kakao.com/",
+      "https://www.yonhapnewstv.co.kr/news/AKR20261210094541T6E",
+      "https://www.yonhapnewstv.co.kr/news/MYH20261210134158laK",
+      "https://www.korea.kr/",
       "https://www.hometax.go.kr/",
-      "https://www.yonhapnewstv.co.kr/news/MYH20261209103451vRb",
+      "https://www.yonhapnewstv.co.kr/news/MYH20261210151225T1L",
+      "https://www.daum.net/",
+      "https://www.naver.com/",
       "https://www.snu.ac.kr/"
     ],
     "static_urls": [
