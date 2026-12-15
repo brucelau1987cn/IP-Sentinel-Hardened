@@ -8,13 +8,28 @@
   },
   "trust_module": {
     "white_urls": [
-      "https://www.impots.gouv.fr/",
-      "https://www.cdiscount.com/",
+      "https://www.france24.com/fr/asie-pacifique/20261214-coree-du-nord-reviser-strategie-defense-nucleaire-accelerer-programme-kim-jong-un",
       "https://www.credit-agricole.fr/",
-      "https://www.amazon.fr/",
-      "https://www.sncf.com/",
+      "https://www.france24.com/fr/moyen-orient/20261215-kaja-kallas-en-isra%C3%ABl-pour-relancer-les-relations-entre-l-ue-et-le-gouvernement-post-netanyahu",
+      "https://www.service-public.fr/",
+      "https://www.france24.com/fr/france/20261215-france-presidentielle-2027-pouvoirs-president-republique-constitution",
+      "https://www.france24.com/fr/france/20261215-recours-judiciaires-de-le-pen-les-sc%C3%A9narios-possibles-d-ici-la-pr%C3%A9sidentielle",
+      "https://www.cdiscount.com/",
+      "https://www.france24.com/fr/france/20261215-hommage-ginette-kolinka-le-pen-presence-rn-ceremonie-invalides-extreme-droite",
       "https://www.sorbonne-universite.fr/",
-      "https://www.service-public.fr/"
+      "https://www.france24.com/fr/%C3%A9co-tech/20261215-france-24-perturbations-de-nos-antennes-et-de-nos-supports-num%C3%A9riques-en-raison-d-une-panne",
+      "https://www.impots.gouv.fr/",
+      "https://www.france24.com/fr/%C3%A9missions/focus/20261215-fl%C3%A9au-de-la-pollution-en-indon%C3%A9sie-microplastique-l-ennemi-invisible",
+      "https://www.france24.com/fr/afrique/20261214-au-s%C3%A9n%C3%A9gal-bassirou-diamoye-faye-adopte-le-budget-2027-par-d%C3%A9cret-pour-d%C3%A9bloquer-l-aide-du-fmi",
+      "https://www.france24.com/fr/am%C3%A9riques/20261215-au-g20-%C3%A0-miami-l-ia-et-sa-r%C3%A9gulation-au-programme-de-mardi",
+      "https://www.france24.com/fr/%C3%A9missions/les-cl%C3%A9s-de-l-info/20261214-g20-donald-trump-peut-il-changer-les-r%C3%A8gles-du-jeu",
+      "https://www.france24.com/fr/am%C3%A9riques/20261215-venezuela-grace-1-200-personnes-prisonniers-politiques-delcy-rodriguez",
+      "https://www.france24.com/fr/%C3%A9missions/journal-de-l-afrique/20261214-rdc-f%C3%A9lix-tshisekedi-relance-l-appel-au-dialogue-national",
+      "https://www.france24.com/fr/europe/20261215-en-allemagne-l-extr%C3%AAme-droite-lance-son-offensive-pour-la-remigration-en-saxe-anhalt",
+      "https://www.france24.com/fr/france/20261215-france-presidentielle-2027-mauvaise-posture-gabriel-attal-veut-tracer-route",
+      "https://www.france24.com/fr/france/20261215-changement-climatique-la-france-lance-une-plaforme-pour-aider-%C3%A0-pr%C3%A9venir-les-catastrophes",
+      "https://www.amazon.fr/",
+      "https://www.sncf.com/"
     ],
     "static_urls": [
       "https://www.service-public.fr/",
