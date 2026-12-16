@@ -8,28 +8,13 @@
   },
   "trust_module": {
     "white_urls": [
-      "https://vnexpress.net/",
-      "https://vnexpress.net/thoi-quen-tam-su-voi-ngua-cua-ceo-anthropic-5156490.html",
-      "https://vnexpress.net/ong-zelensky-toi-san-sang-roi-ghe-neu-dieu-do-giup-cham-dut-xung-dot-5156577.html",
-      "https://vnu.edu.vn/",
-      "https://vnexpress.net/nam-sinh-chuyen-lam-son-gianh-hoc-bong-9-7-ty-dong-toi-my-5156510.html",
-      "https://vnexpress.net/cu-ba-103-tuoi-van-danh-golf-uong-vang-trang-moi-ngay-5156366.html",
       "https://shopee.vn/",
-      "https://vnexpress.net/sinh-vien-it-chua-ra-truong-da-lo-re-huong-5156568.html",
-      "https://dichvucong.gov.vn/",
-      "https://vnexpress.net/nguoi-bi-chap-nhan-xe-la-do-truoc-cua-sao-nhieu-nguoi-viet-lai-muon-cam-5156445.html",
-      "https://vnexpress.net/khach-viet-choang-vi-lanh-am-30-do-c-o-cap-nhi-tan-5155929.html",
-      "https://vnexpress.net/ong-trump-tiet-lo-ly-do-hau-thuan-jensen-huang-phuc-chuc-5156581.html",
-      "https://chinhphu.vn/",
-      "https://vnexpress.net/mang-song-bien-vao-can-ho-82-m2-o-tp-hcm-5156415.html",
-      "https://vnexpress.net/pho-thu-tuong-yeu-cau-giam-toi-da-khau-trung-gian-kinh-doanh-xang-dau-5156556.html",
-      "https://vnexpress.net/cach-di-chuyen-moi-khi-qua-vong-xoay-dan-chu-5156555.html",
-      "https://www.vietcombank.com.vn/",
-      "https://vnexpress.net/messi-lap-ky-luc-ba-nam-lien-tiep-hay-nhat-mls-5156569.html",
-      "https://vnexpress.net/bac-si-viet-nam-van-hanh-robot-phuong-hoang-5156539.html",
       "https://tiki.vn/",
-      "https://vnexpress.net/nghich-ly-cua-hlv-postecoglou-o-al-nassr-5156572.html",
-      "https://vnexpress.net/toi-mac-ke-chuyen-hang-quan-tang-gia-vi-tu-nau-an-o-nha-5155990.html"
+      "https://vnexpress.net/",
+      "https://www.vietcombank.com.vn/",
+      "https://vnu.edu.vn/",
+      "https://dichvucong.gov.vn/",
+      "https://chinhphu.vn/"
     ],
     "static_urls": [
       "https://chinhphu.vn/",
