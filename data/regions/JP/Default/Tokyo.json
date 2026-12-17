@@ -9,21 +9,21 @@
   "trust_module": {
     "white_urls": [
       "https://www.mhlw.go.jp/",
-      "https://www.smbc.co.jp/",
-      "https://news.yahoo.co.jp/pickup/6606512?source=rss",
+      "https://news.yahoo.co.jp/pickup/6606625?source=rss",
       "https://www.yahoo.co.jp/",
-      "https://www.jreast.co.jp/",
-      "https://news.yahoo.co.jp/pickup/6606510?source=rss",
-      "https://news.yahoo.co.jp/pickup/6606513?source=rss",
-      "https://news.yahoo.co.jp/pickup/6606509?source=rss",
-      "https://www.rakuten.co.jp/",
+      "https://news.yahoo.co.jp/pickup/6606608?source=rss",
+      "https://news.yahoo.co.jp/pickup/6606624?source=rss",
       "https://www.japan.go.jp/",
+      "https://news.yahoo.co.jp/pickup/6606626?source=rss",
+      "https://www.rakuten.co.jp/",
+      "https://www.smbc.co.jp/",
+      "https://news.yahoo.co.jp/pickup/6606611?source=rss",
+      "https://www.jreast.co.jp/",
+      "https://news.yahoo.co.jp/pickup/6606620?source=rss",
+      "https://news.yahoo.co.jp/pickup/6606618?source=rss",
       "https://www.amazon.co.jp/",
-      "https://www.u-tokyo.ac.jp/",
-      "https://news.yahoo.co.jp/pickup/6606514?source=rss",
-      "https://news.yahoo.co.jp/pickup/6606511?source=rss",
-      "https://news.yahoo.co.jp/pickup/6606504?source=rss",
-      "https://news.yahoo.co.jp/pickup/6606505?source=rss"
+      "https://news.yahoo.co.jp/pickup/6606613?source=rss",
+      "https://www.u-tokyo.ac.jp/"
     ],
     "static_urls": [
       "https://www.japan.go.jp/",
